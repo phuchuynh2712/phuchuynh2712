@@ -2,7 +2,7 @@
 
 Senior Software Engineer · Mobile (iOS, Android, Flutter) · Ho Chi Minh City, Vietnam
 
-I design and build mobile apps for fintech, banking and healthcare teams. I have 10+ years of native and cross-platform experience, with a desktop background on macOS and Windows. I lead technical design and mentor engineers.
+I design and build mobile apps for fintech, banking and healthcare teams. I have 10+ years in software engineering, 4+ of them on iOS and Android, with a desktop background on macOS and Windows. I lead technical design and mentor engineers.
 
 ## Working on
 
